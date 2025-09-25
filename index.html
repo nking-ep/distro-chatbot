@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chatbot Inline</title>
+  <style>
+    html,body{height:100%;margin:0}
+    #Distro{height:100vh}   /* makes the chat tall/visible */
+  </style>
+  <script>
+    var s = document.createElement('script');
+    s.src = 'https://serve.distro.app/embedded-chat-dist/bundle.min.js?v=' + new Date().getTime();
+    s.dataset.containerId = "Distro";
+    s.dataset.display = "inline";       // render inside the div
+    s.dataset.enterpriseId = "67aa2e2b743250a135cbf62b";
+    document.head.appendChild(s);
+  </script>
+</head>
+<body>
+  <div id="Distro"></div>
+</body>
+</html>
